@@ -1,0 +1,16 @@
+.button {
+  position: fixed; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); z-index: 40;
+  width: 58px; height: 58px; display: grid; place-items: center; border-radius: 50%;
+  background: #25d366; color: #fff !important; box-shadow: 0 8px 24px rgba(37, 211, 102, 0.45);
+  transition: transform var(--transition);
+}
+.button:hover { transform: scale(1.08); }
+.button::after { content: ''; position: absolute; inset: 0; border-radius: 50%; border: 2px solid #25d366; animation: pulse 2.4s ease-out infinite; }
+.tooltip {
+  position: absolute; right: 70px; white-space: nowrap; padding: 0.4rem 0.8rem; border-radius: var(--radius-pill);
+  background: var(--color-white); color: var(--color-navy); font-size: 0.85rem; font-weight: 600; box-shadow: var(--shadow);
+  opacity: 0; transform: translateX(6px); transition: all var(--transition); pointer-events: none;
+}
+.button:hover .tooltip, .button:focus-visible .tooltip { opacity: 1; transform: none; }
+@keyframes pulse { 0% { transform: scale(1); opacity: .7; } 100% { transform: scale(1.5); opacity: 0; } }
+@media (max-width: 600px) { .button { width: 52px; height: 52px; } .tooltip { display: none; } }

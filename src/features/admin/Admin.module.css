@@ -1,0 +1,25 @@
+.panel { display: flex; flex-direction: column; gap: 1.5rem; }
+.toolbar { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1rem; }
+.toolbar > :first-child { min-width: 240px; }
+.tabs { display: flex; gap: 0.5rem; }
+.tabs button { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.6rem 1.1rem; border-radius: var(--radius-pill); border: 1px solid var(--color-border); background: var(--color-white); font: 600 0.9rem var(--font-heading); color: var(--color-navy); cursor: pointer; }
+.tabs .tabActive { background: var(--color-navy); color: var(--color-white); border-color: var(--color-navy); }
+.filters { display: grid; gap: 1rem; align-items: end; grid-template-columns: 1fr; padding: 1.25rem; border-radius: var(--radius); background: var(--color-white); border: 1px solid var(--color-border); }
+@media (min-width: 800px) { .filters { grid-template-columns: repeat(4, 1fr) auto; } }
+.tableWrap { overflow-x: auto; border-radius: var(--radius); border: 1px solid var(--color-border); background: var(--color-white); }
+.table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.table th { text-align: left; padding: 0.85rem 1rem; background: var(--color-bg-soft); color: var(--color-navy); font-family: var(--font-heading); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; white-space: nowrap; }
+.table td { padding: 0.85rem 1rem; border-top: 1px solid var(--color-border); vertical-align: middle; }
+.table code { font-size: 0.82rem; color: var(--color-blue-700); }
+.rowOpen td { background: #f5faff; }
+.detailRow td { background: #f5faff; border-top: 0; }
+.expand { display: inline-flex; align-items: center; gap: 0.25rem; background: none; border: 0; color: var(--color-blue); font-weight: 600; cursor: pointer; white-space: nowrap; }
+.expand[aria-expanded='true'] svg { transform: rotate(180deg); }
+.empty { padding: 2.5rem; text-align: center; color: var(--color-text-muted); background: var(--color-white); border-radius: var(--radius); border: 1px dashed var(--color-border); }
+.detail { display: grid; gap: 1.5rem; grid-template-columns: 1fr; padding: 0.5rem 0; }
+@media (min-width: 900px) { .detail { grid-template-columns: 1.3fr 1fr; } }
+.dataList { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0.75rem 1.25rem; margin: 0; }
+.dataList dt { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-text-muted); }
+.dataList dd { margin: 0; word-break: break-word; }
+.manage { display: flex; flex-direction: column; gap: 0.85rem; }
+.history { grid-column: 1 / -1; margin: 0; padding-left: 1.2rem; font-size: 0.85rem; color: var(--color-text-muted); }

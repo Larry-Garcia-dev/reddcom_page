@@ -1,0 +1,41 @@
+/* Tokens de diseño extraídos del logo de Reddcom Group */
+:root {
+  --color-navy: #012b67;
+  --color-navy-900: #011a40;
+  --color-blue-700: #014090;
+  --color-blue: #0177c1;
+  --color-cyan: #03aee2;
+  --color-teal: #03d9b3;
+
+  --color-text: #1c2b45;
+  --color-text-muted: #5a6a84;
+  --color-bg: #ffffff;
+  --color-bg-soft: #f3f7fc;
+  --color-border: #dde5f0;
+  --color-white: #ffffff;
+
+  --color-success: #0e8a5f;
+  --color-success-bg: #e5f7ef;
+  --color-error: #c62828;
+  --color-error-bg: #fdecec;
+  --color-warning-bg: #fff6e0;
+
+  --gradient-brand: linear-gradient(135deg, var(--color-navy) 0%, var(--color-blue) 55%, var(--color-cyan) 100%);
+  --gradient-accent: linear-gradient(90deg, var(--color-cyan), var(--color-teal));
+
+  --font-heading: 'Montserrat', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+
+  --radius-sm: 6px;
+  --radius: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 3px rgba(1, 43, 103, 0.08);
+  --shadow: 0 8px 24px rgba(1, 43, 103, 0.1);
+  --shadow-lg: 0 18px 48px rgba(1, 43, 103, 0.16);
+
+  --container: 1200px;
+  --header-height: 76px;
+  --transition: 200ms ease;
+}

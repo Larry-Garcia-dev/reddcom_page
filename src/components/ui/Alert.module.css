@@ -1,0 +1,8 @@
+.alert { display: flex; gap: 0.75rem; padding: 1rem 1.25rem; border-radius: var(--radius); border-left: 4px solid; font-size: 0.95rem; }
+.alert p:last-child { margin-bottom: 0; }
+.icon { flex-shrink: 0; margin-top: 2px; }
+.title { display: block; margin-bottom: 0.2rem; font-family: var(--font-heading); }
+.success { background: var(--color-success-bg); border-color: var(--color-success); color: #0b5e41; }
+.error { background: var(--color-error-bg); border-color: var(--color-error); color: #8e1c1c; }
+.info { background: #e6f4fb; border-color: var(--color-cyan); color: var(--color-navy); }
+.warning { background: var(--color-warning-bg); border-color: #e0a100; color: #6b4d00; }

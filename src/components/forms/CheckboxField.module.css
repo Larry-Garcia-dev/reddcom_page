@@ -1,0 +1,4 @@
+.wrapper { display: flex; flex-direction: column; gap: 0.25rem; }
+.label { display: flex; gap: 0.65rem; align-items: flex-start; font-size: 0.9rem; color: var(--color-text-muted); cursor: pointer; }
+.input { width: 20px; height: 20px; flex-shrink: 0; margin-top: 2px; accent-color: var(--color-blue); }
+.error { color: var(--color-error); font-size: 0.82rem; padding-left: 1.9rem; }

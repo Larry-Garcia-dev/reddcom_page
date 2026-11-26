@@ -1,0 +1,9 @@
+.vacancy { display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; padding: 1.75rem; border-radius: var(--radius-lg); border: 1px solid var(--color-border); background: var(--color-white); height: 100%; }
+.vacancy h3 { margin: 0.4rem 0 0; }
+.city { display: flex; align-items: center; gap: 0.3rem; color: var(--color-blue); font-size: 0.9rem; font-weight: 600; margin: 0; }
+.desc { color: var(--color-text-muted); font-size: 0.93rem; flex: 1; }
+.paths { display: grid; gap: 1.5rem; grid-template-columns: 1fr; }
+@media (min-width: 760px) { .paths { grid-template-columns: 1fr 1fr; } }
+.paths article { padding: 2rem; border-radius: var(--radius-lg); background: var(--color-white); box-shadow: var(--shadow-sm); border-left: 4px solid var(--color-teal); }
+.paths p { color: var(--color-text-muted); }
+.anchor { scroll-margin-top: calc(var(--header-height) + 50px); }

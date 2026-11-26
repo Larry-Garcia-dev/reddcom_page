@@ -1,0 +1,7 @@
+.box { text-align: center; padding: 1.5rem 0.5rem; outline: none; }
+.icon { color: var(--color-success); margin: 0 auto 1rem; }
+.title { font-size: 1.5rem; }
+.code { display: inline-flex; flex-direction: column; gap: 0.2rem; margin: 0.5rem 0 1.25rem; padding: 0.9rem 1.5rem; border-radius: var(--radius); background: var(--color-bg-soft); border: 1px dashed var(--color-blue); }
+.code span { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-text-muted); }
+.code strong { font-family: ui-monospace, monospace; font-size: 1.3rem; color: var(--color-navy); letter-spacing: 0.06em; user-select: all; }
+.body { color: var(--color-text-muted); max-width: 520px; margin: 0 auto 1.25rem; }

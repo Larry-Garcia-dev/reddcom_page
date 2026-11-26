@@ -1,0 +1,6 @@
+.badge { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.2rem 0.65rem; border-radius: var(--radius-pill); font-size: 0.75rem; font-weight: 600; white-space: nowrap; }
+.blue { background: #e3f1fb; color: var(--color-blue-700); }
+.teal { background: #dcf8f1; color: #04735f; }
+.gray { background: #edf1f6; color: var(--color-text-muted); }
+.orange { background: #fff1dc; color: #8a5300; }
+.green { background: var(--color-success-bg); color: var(--color-success); }

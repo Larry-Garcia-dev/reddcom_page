@@ -1,0 +1,7 @@
+.wrap { padding-block: clamp(3rem, 6vw, 5rem); }
+.banner { position: relative; overflow: hidden; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2rem; padding: clamp(2rem, 5vw, 3.5rem); border-radius: var(--radius-lg); background: var(--gradient-brand); color: var(--color-white); box-shadow: var(--shadow-lg); }
+.pattern { position: absolute; right: -80px; top: -40px; width: 460px; opacity: 0.3; pointer-events: none; }
+.copy { position: relative; max-width: 560px; }
+.title { color: var(--color-white); margin-bottom: 0.5rem; }
+.text { color: rgba(255,255,255,.85); margin: 0; font-size: 1.05rem; }
+.actions { position: relative; display: flex; flex-wrap: wrap; gap: 1rem; }

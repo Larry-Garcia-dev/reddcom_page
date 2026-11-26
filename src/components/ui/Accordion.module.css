@@ -1,0 +1,13 @@
+.accordion { display: flex; flex-direction: column; gap: 0.75rem; }
+.item { border: 1px solid var(--color-border); border-radius: var(--radius); background: var(--color-white); transition: box-shadow var(--transition); }
+.open { box-shadow: var(--shadow-sm); border-color: var(--color-cyan); }
+.heading { margin: 0; font-size: 1rem; }
+.trigger {
+  width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+  padding: 1.1rem 1.25rem; background: none; border: 0; cursor: pointer; text-align: left;
+  font: 600 1rem var(--font-heading); color: var(--color-navy);
+}
+.chevron { flex-shrink: 0; transition: transform var(--transition); color: var(--color-blue); }
+.open .chevron { transform: rotate(180deg); }
+.panel { padding: 0 1.25rem 1.1rem; color: var(--color-text-muted); }
+.panel p { margin: 0; }

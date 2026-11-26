@@ -1,0 +1,17 @@
+.fieldset { border: 0; padding: 0; margin: 0; }
+.legend { font-weight: 600; font-size: 0.92rem; color: var(--color-navy); margin-bottom: 0.6rem; }
+.grid { display: grid; gap: 0.75rem; grid-template-columns: 1fr; }
+@media (min-width: 720px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+.card {
+  position: relative; display: flex; flex-direction: column; gap: 0.3rem; padding: 1.1rem; cursor: pointer;
+  border: 2px solid var(--color-border); border-radius: var(--radius); background: var(--color-white);
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+.card:hover { border-color: #a8c4e0; }
+.card:focus-within { box-shadow: 0 0 0 4px rgba(1,119,193,.15); }
+.active { border-color: var(--color-blue); background: #f2f9fe; box-shadow: var(--shadow-sm); }
+.input { position: absolute; opacity: 0; pointer-events: none; }
+.icon { color: var(--color-blue); }
+.title { font-weight: 700; font-family: var(--font-heading); color: var(--color-navy); font-size: 0.95rem; }
+.desc { font-size: 0.82rem; color: var(--color-text-muted); }
+.error { color: var(--color-error); font-size: 0.82rem; }

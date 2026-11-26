@@ -1,0 +1,11 @@
+.section { padding-block: clamp(3.5rem, 7vw, 6rem); position: relative; overflow: hidden; }
+.default { background: var(--color-bg); }
+.soft { background: var(--color-bg-soft); }
+.dark { background: var(--color-navy); color: rgba(255, 255, 255, 0.86); }
+.dark h2, .dark h3 { color: var(--color-white); }
+.dark::before {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background-image: radial-gradient(rgba(3, 174, 226, 0.22) 1px, transparent 1px);
+  background-size: 26px 26px; opacity: 0.5;
+}
+.dark > * { position: relative; }

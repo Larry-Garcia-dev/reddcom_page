@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /linea-etica/consulta
+
+Sitemap: https://www.reddcom.com.co/sitemap.xml

@@ -1,0 +1,7 @@
+.card { display: flex; gap: 1.25rem; align-items: flex-start; padding: 1.5rem; border-radius: var(--radius-lg); background: var(--color-white); border: 1px solid var(--color-border); height: 100%; }
+.compact { flex-direction: column; align-items: center; text-align: center; gap: 0.75rem; }
+.logo { flex-shrink: 0; width: 76px; height: 76px; display: grid; place-items: center; border-radius: var(--radius); background: var(--color-bg-soft); color: var(--color-blue); }
+.logo img { max-width: 80%; max-height: 80%; object-fit: contain; }
+.name { font-size: 1.02rem; margin-bottom: 0.4rem; }
+.compact .name { font-size: 0.92rem; margin: 0; }
+.relation { color: var(--color-text-muted); font-size: 0.92rem; margin: 0.6rem 0 0; }
