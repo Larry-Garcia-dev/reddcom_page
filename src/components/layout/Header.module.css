@@ -1,4 +1,10 @@
-.header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.96); backdrop-filter: blur(10px); transition: box-shadow var(--transition); }
+.header { position: sticky; top: 0; z-index: 50; transition: box-shadow var(--transition); }
+/* El blur va en un pseudo-elemento: backdrop-filter en .header convertiría al header en
+   bloque contenedor del menú móvil (position: fixed) y lo recortaría. */
+.header::before {
+  content: ''; position: absolute; inset: 0; z-index: -1;
+  background: rgba(255,255,255,0.96); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+}
 .scrolled { box-shadow: var(--shadow-sm); }
 
 .topbar { background: var(--color-navy); color: rgba(255,255,255,.8); font-size: 0.8rem; }

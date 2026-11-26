@@ -7,6 +7,8 @@ import Button from '../ui/Button';
 import Logo from './Logo';
 import styles from './Header.module.css';
 
+const canHover = () => typeof window !== 'undefined' && window.matchMedia('(hover: hover) and (min-width: 1081px)').matches;
+
 function NavItem({ item, onNavigate }) {
   const [open, setOpen] = useState(false);
   const linkClass = ({ isActive }) => `${styles.link} ${isActive ? styles.active : ''}`;
@@ -24,8 +26,8 @@ function NavItem({ item, onNavigate }) {
   return (
     <li
       className={`${styles.hasChildren} ${open ? styles.open : ''}`}
-      onMouseEnter={() => setOpen(true)}
-      onMouseLeave={() => setOpen(false)}
+      onMouseEnter={() => canHover() && setOpen(true)}
+      onMouseLeave={() => canHover() && setOpen(false)}
       onKeyDown={(e) => e.key === 'Escape' && setOpen(false)}
     >
       <button type="button" className={styles.link} aria-expanded={open} aria-haspopup="true" onClick={() => setOpen((v) => !v)}>
